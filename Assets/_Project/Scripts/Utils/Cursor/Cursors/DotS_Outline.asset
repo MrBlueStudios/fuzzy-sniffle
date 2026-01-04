@@ -1,0 +1,17 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: bbfffacc47dc37741a0cf7e7b703db06, type: 3}
+  m_Name: DotS_Outline
+  m_EditorClassIdentifier: Assembly-CSharp::LuaMeister.Cursors.CursorObject
+  sprite: {fileID: 21300000, guid: 45b52649d2af5e546b5c2c6f3c9acd63, type: 3}
+  cursor: {fileID: 2800000, guid: 20bf2425f68e2344d9d2a295b3195395, type: 3}
+  hotspot: {x: 16, y: 16}
